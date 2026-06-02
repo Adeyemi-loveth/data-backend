@@ -1,0 +1,502 @@
+[
+    {
+        "student_id": "STU0001",
+        "name": "Samuel Ibrahim",
+        "age": 23,
+        "grade": "E",
+        "gpa": 0.51,
+        "year_of_study": 5,
+        "department": "Business Administration",
+        "passed": true
+    },
+    {
+        "student_id": "STU0002",
+        "name": "happiness Xavier",
+        "age": 16,
+        "grade": "D",
+        "gpa": 1.92,
+        "year_of_study": 4,
+        "department": "Law",
+        "passed": true
+    },
+    {
+        "student_id": "STU0003",
+        "name": "Tobiloba Adeogun",
+        "age": 20,
+        "grade": "F",
+        "gpa": 0.13,
+        "year_of_study": 2,
+        "department": "Business Administration",
+        "passed": false
+    },
+    {
+        "student_id": "STU0004",
+        "name": "Yewande Dike",
+        "age": 19,
+        "grade": "E",
+        "gpa": 0.87,
+        "year_of_study": 4,
+        "department": "Psychology",
+        "passed": true
+    },
+    {
+        "student_id": "STU0005",
+        "name": "Wale Adeogun",
+        "age": 23,
+        "grade": "A",
+        "gpa": 4.93,
+        "year_of_study": 2,
+        "department": "Medicine",
+        "passed": true
+    },
+    {
+        "student_id": "STU0006",
+        "name": "Vivian Balogun",
+        "age": 23,
+        "grade": "E",
+        "gpa": 1.09,
+        "year_of_study": 1,
+        "department": "Mathematics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0007",
+        "name": "Zara Nwachukwu",
+        "age": 17,
+        "grade": "A",
+        "gpa": 4.69,
+        "year_of_study": 4,
+        "department": "Engineering",
+        "passed": true
+    },
+    {
+        "student_id": "STU0008",
+        "name": "grace Peters",
+        "age": 16,
+        "grade": "D",
+        "gpa": 1.74,
+        "year_of_study": 3,
+        "department": "Physics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0009",
+        "name": "Bashola Lawal",
+        "age": 28,
+        "grade": "F",
+        "gpa": 0.17,
+        "year_of_study": 1,
+        "department": "Economics",
+        "passed": false
+    },
+    {
+        "student_id": "STU0010",
+        "name": "grace Nwachukwu",
+        "age": 26,
+        "grade": "A",
+        "gpa": 4.7,
+        "year_of_study": 3,
+        "department": "Engineering",
+        "passed": true
+    },
+    {
+        "student_id": "STU0011",
+        "name": "Tobiloba Haruna",
+        "age": 21,
+        "grade": "E",
+        "gpa": 1.24,
+        "year_of_study": 5,
+        "department": "Business Administration",
+        "passed": true
+    },
+    {
+        "student_id": "STU0012",
+        "name": "Samuel Taiwo",
+        "age": 21,
+        "grade": "A",
+        "gpa": 4.74,
+        "year_of_study": 4,
+        "department": "Psychology",
+        "passed": true
+    },
+    {
+        "student_id": "STU0013",
+        "name": "enoch Williams",
+        "age": 22,
+        "grade": "D",
+        "gpa": 2.01,
+        "year_of_study": 5,
+        "department": "Business Administration",
+        "passed": true
+    },
+    {
+        "student_id": "STU0014",
+        "name": "Ruth Adeogun",
+        "age": 21,
+        "grade": "A",
+        "gpa": 4.74,
+        "year_of_study": 2,
+        "department": "Business Administration",
+        "passed": true
+    },
+    {
+        "student_id": "STU0015",
+        "name": "king Balogun",
+        "age": 20,
+        "grade": "A",
+        "gpa": 4.76,
+        "year_of_study": 5,
+        "department": "Computer Science",
+        "passed": true
+    },
+    {
+        "student_id": "STU0016",
+        "name": "Chukwu Usman",
+        "age": 27,
+        "grade": "F",
+        "gpa": 0.2,
+        "year_of_study": 5,
+        "department": "Mathematics",
+        "passed": false
+    },
+    {
+        "student_id": "STU0017",
+        "name": "precious Kolawole",
+        "age": 16,
+        "grade": "A",
+        "gpa": 4.93,
+        "year_of_study": 4,
+        "department": "Engineering",
+        "passed": true
+    },
+    {
+        "student_id": "STU0018",
+        "name": "don Lawal",
+        "age": 23,
+        "grade": "B",
+        "gpa": 4.04,
+        "year_of_study": 5,
+        "department": "Physics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0019",
+        "name": "ifeoluwa Vincent",
+        "age": 23,
+        "grade": "A",
+        "gpa": 4.55,
+        "year_of_study": 2,
+        "department": "Mathematics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0020",
+        "name": "Tobiloba Dike",
+        "age": 17,
+        "grade": "B",
+        "gpa": 3.91,
+        "year_of_study": 2,
+        "department": "Mathematics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0021",
+        "name": "precious Balogun",
+        "age": 17,
+        "grade": "A",
+        "gpa": 4.56,
+        "year_of_study": 2,
+        "department": "Mathematics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0022",
+        "name": "Uche Yusuf",
+        "age": 22,
+        "grade": "A",
+        "gpa": 4.58,
+        "year_of_study": 5,
+        "department": "Engineering",
+        "passed": true
+    },
+    {
+        "student_id": "STU0023",
+        "name": "Adegunju Ibrahim",
+        "age": 26,
+        "grade": "A",
+        "gpa": 4.71,
+        "year_of_study": 5,
+        "department": "Mathematics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0024",
+        "name": "Wale Okafor",
+        "age": 24,
+        "grade": "A",
+        "gpa": 4.78,
+        "year_of_study": 5,
+        "department": "Economics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0025",
+        "name": "daniel Vincent",
+        "age": 22,
+        "grade": "B",
+        "gpa": 4.24,
+        "year_of_study": 3,
+        "department": "Computer Science",
+        "passed": true
+    },
+    {
+        "student_id": "STU0026",
+        "name": "Xena Eze",
+        "age": 22,
+        "grade": "B",
+        "gpa": 3.63,
+        "year_of_study": 4,
+        "department": "Computer Science",
+        "passed": true
+    },
+    {
+        "student_id": "STU0027",
+        "name": "daniel Okafor",
+        "age": 26,
+        "grade": "A",
+        "gpa": 4.8,
+        "year_of_study": 1,
+        "department": "Engineering",
+        "passed": true
+    },
+    {
+        "student_id": "STU0028",
+        "name": "emeka Taiwo",
+        "age": 21,
+        "grade": "D",
+        "gpa": 1.94,
+        "year_of_study": 2,
+        "department": "Computer Science",
+        "passed": true
+    },
+    {
+        "student_id": "STU0029",
+        "name": "damilola Musa",
+        "age": 27,
+        "grade": "E",
+        "gpa": 1.32,
+        "year_of_study": 2,
+        "department": "Medicine",
+        "passed": true
+    },
+    {
+        "student_id": "STU0030",
+        "name": "Xena Gbenga",
+        "age": 17,
+        "grade": "C",
+        "gpa": 2.86,
+        "year_of_study": 2,
+        "department": "Business Administration",
+        "passed": true
+    },
+    {
+        "student_id": "STU0031",
+        "name": "precious Musa",
+        "age": 21,
+        "grade": "A",
+        "gpa": 4.99,
+        "year_of_study": 3,
+        "department": "Biochemistry",
+        "passed": true
+    },
+    {
+        "student_id": "STU0032",
+        "name": "Uche Adeogun",
+        "age": 25,
+        "grade": "E",
+        "gpa": 0.63,
+        "year_of_study": 4,
+        "department": "Medicine",
+        "passed": true
+    },
+    {
+        "student_id": "STU0033",
+        "name": "happiness Yusuf",
+        "age": 28,
+        "grade": "B",
+        "gpa": 4.08,
+        "year_of_study": 4,
+        "department": "Engineering",
+        "passed": true
+    },
+    {
+        "student_id": "STU0034",
+        "name": "don Musa",
+        "age": 19,
+        "grade": "B",
+        "gpa": 3.67,
+        "year_of_study": 4,
+        "department": "Medicine",
+        "passed": true
+    },
+    {
+        "student_id": "STU0035",
+        "name": "Adeyemi Xavier",
+        "age": 25,
+        "grade": "C",
+        "gpa": 3.02,
+        "year_of_study": 5,
+        "department": "Business Administration",
+        "passed": true
+    },
+    {
+        "student_id": "STU0036",
+        "name": "loveth Williams",
+        "age": 25,
+        "grade": "B",
+        "gpa": 3.77,
+        "year_of_study": 3,
+        "department": "Psychology",
+        "passed": true
+    },
+    {
+        "student_id": "STU0037",
+        "name": "daniel Zubair",
+        "age": 21,
+        "grade": "B",
+        "gpa": 3.56,
+        "year_of_study": 3,
+        "department": "Computer Science",
+        "passed": true
+    },
+    {
+        "student_id": "STU0038",
+        "name": "Tobiloba Nwachukwu",
+        "age": 20,
+        "grade": "A",
+        "gpa": 4.81,
+        "year_of_study": 5,
+        "department": "Economics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0039",
+        "name": "happiness Gbenga",
+        "age": 27,
+        "grade": "D",
+        "gpa": 2.08,
+        "year_of_study": 2,
+        "department": "Physics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0040",
+        "name": "moses Peters",
+        "age": 18,
+        "grade": "D",
+        "gpa": 2.32,
+        "year_of_study": 4,
+        "department": "Business Administration",
+        "passed": true
+    },
+    {
+        "student_id": "STU0041",
+        "name": "Chukwu Okafor",
+        "age": 25,
+        "grade": "A",
+        "gpa": 4.62,
+        "year_of_study": 3,
+        "department": "Engineering",
+        "passed": true
+    },
+    {
+        "student_id": "STU0042",
+        "name": "Tobiloba Chukwu",
+        "age": 22,
+        "grade": "A",
+        "gpa": 4.65,
+        "year_of_study": 2,
+        "department": "Psychology",
+        "passed": true
+    },
+    {
+        "student_id": "STU0043",
+        "name": "Chukwu Balogun",
+        "age": 16,
+        "grade": "C",
+        "gpa": 2.96,
+        "year_of_study": 3,
+        "department": "Biochemistry",
+        "passed": true
+    },
+    {
+        "student_id": "STU0044",
+        "name": "don Yusuf",
+        "age": 21,
+        "grade": "A",
+        "gpa": 4.71,
+        "year_of_study": 2,
+        "department": "Psychology",
+        "passed": true
+    },
+    {
+        "student_id": "STU0045",
+        "name": "Wale Lawal",
+        "age": 23,
+        "grade": "B",
+        "gpa": 3.75,
+        "year_of_study": 2,
+        "department": "Mathematics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0046",
+        "name": "moses Peters",
+        "age": 19,
+        "grade": "A",
+        "gpa": 4.83,
+        "year_of_study": 5,
+        "department": "Law",
+        "passed": true
+    },
+    {
+        "student_id": "STU0047",
+        "name": "oluwasayo Usman",
+        "age": 24,
+        "grade": "D",
+        "gpa": 1.58,
+        "year_of_study": 1,
+        "department": "Physics",
+        "passed": true
+    },
+    {
+        "student_id": "STU0048",
+        "name": "Ruth Okafor",
+        "age": 22,
+        "grade": "B",
+        "gpa": 3.56,
+        "year_of_study": 3,
+        "department": "Law",
+        "passed": true
+    },
+    {
+        "student_id": "STU0049",
+        "name": "moses Kolawole",
+        "age": 28,
+        "grade": "B",
+        "gpa": 3.84,
+        "year_of_study": 3,
+        "department": "Psychology",
+        "passed": true
+    },
+    {
+        "student_id": "STU0050",
+        "name": "don Balogun",
+        "age": 25,
+        "grade": "B",
+        "gpa": 4.13,
+        "year_of_study": 3,
+        "department": "Biochemistry",
+        "passed": true
+    }
+]

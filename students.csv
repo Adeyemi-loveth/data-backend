@@ -1,0 +1,51 @@
+student_id,name,age,grade,gpa,year_of_study,department,passed
+STU0001,Samuel Ibrahim,23,E,0.51,5,Business Administration,True
+STU0002,happiness Xavier,16,D,1.92,4,Law,True
+STU0003,Tobiloba Adeogun,20,F,0.13,2,Business Administration,False
+STU0004,Yewande Dike,19,E,0.87,4,Psychology,True
+STU0005,Wale Adeogun,23,A,4.93,2,Medicine,True
+STU0006,Vivian Balogun,23,E,1.09,1,Mathematics,True
+STU0007,Zara Nwachukwu,17,A,4.69,4,Engineering,True
+STU0008,grace Peters,16,D,1.74,3,Physics,True
+STU0009,Bashola Lawal,28,F,0.17,1,Economics,False
+STU0010,grace Nwachukwu,26,A,4.7,3,Engineering,True
+STU0011,Tobiloba Haruna,21,E,1.24,5,Business Administration,True
+STU0012,Samuel Taiwo,21,A,4.74,4,Psychology,True
+STU0013,enoch Williams,22,D,2.01,5,Business Administration,True
+STU0014,Ruth Adeogun,21,A,4.74,2,Business Administration,True
+STU0015,king Balogun,20,A,4.76,5,Computer Science,True
+STU0016,Chukwu Usman,27,F,0.2,5,Mathematics,False
+STU0017,precious Kolawole,16,A,4.93,4,Engineering,True
+STU0018,don Lawal,23,B,4.04,5,Physics,True
+STU0019,ifeoluwa Vincent,23,A,4.55,2,Mathematics,True
+STU0020,Tobiloba Dike,17,B,3.91,2,Mathematics,True
+STU0021,precious Balogun,17,A,4.56,2,Mathematics,True
+STU0022,Uche Yusuf,22,A,4.58,5,Engineering,True
+STU0023,Adegunju Ibrahim,26,A,4.71,5,Mathematics,True
+STU0024,Wale Okafor,24,A,4.78,5,Economics,True
+STU0025,daniel Vincent,22,B,4.24,3,Computer Science,True
+STU0026,Xena Eze,22,B,3.63,4,Computer Science,True
+STU0027,daniel Okafor,26,A,4.8,1,Engineering,True
+STU0028,emeka Taiwo,21,D,1.94,2,Computer Science,True
+STU0029,damilola Musa,27,E,1.32,2,Medicine,True
+STU0030,Xena Gbenga,17,C,2.86,2,Business Administration,True
+STU0031,precious Musa,21,A,4.99,3,Biochemistry,True
+STU0032,Uche Adeogun,25,E,0.63,4,Medicine,True
+STU0033,happiness Yusuf,28,B,4.08,4,Engineering,True
+STU0034,don Musa,19,B,3.67,4,Medicine,True
+STU0035,Adeyemi Xavier,25,C,3.02,5,Business Administration,True
+STU0036,loveth Williams,25,B,3.77,3,Psychology,True
+STU0037,daniel Zubair,21,B,3.56,3,Computer Science,True
+STU0038,Tobiloba Nwachukwu,20,A,4.81,5,Economics,True
+STU0039,happiness Gbenga,27,D,2.08,2,Physics,True
+STU0040,moses Peters,18,D,2.32,4,Business Administration,True
+STU0041,Chukwu Okafor,25,A,4.62,3,Engineering,True
+STU0042,Tobiloba Chukwu,22,A,4.65,2,Psychology,True
+STU0043,Chukwu Balogun,16,C,2.96,3,Biochemistry,True
+STU0044,don Yusuf,21,A,4.71,2,Psychology,True
+STU0045,Wale Lawal,23,B,3.75,2,Mathematics,True
+STU0046,moses Peters,19,A,4.83,5,Law,True
+STU0047,oluwasayo Usman,24,D,1.58,1,Physics,True
+STU0048,Ruth Okafor,22,B,3.56,3,Law,True
+STU0049,moses Kolawole,28,B,3.84,3,Psychology,True
+STU0050,don Balogun,25,B,4.13,3,Biochemistry,True
